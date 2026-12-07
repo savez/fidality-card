@@ -11,6 +11,8 @@
 [![Version](https://img.shields.io/github/package-json/v/savez/fidelity-card)](package.json)
 [![Vue 3](https://img.shields.io/badge/Vue-3-42b883)](https://vuejs.org/)
 [![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8)](https://web.dev/progressive-web-apps/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/savez)
+[![Offrimi una birra](https://img.shields.io/badge/Offrimi%20una%20birra-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/goeokwihgz)
 
 PWA Vue 3 per salvare, organizzare e condividere fidelity card senza backend custom.
 
@@ -116,6 +118,7 @@ Leggi [CONTRIBUTING.md](CONTRIBUTING.md) per ambiente di sviluppo, commit conven
 
 - Bug o feature request → [Issue](https://github.com/savez/fidelity-card/issues/new)
 - Domande o discussioni → [Discussions](https://github.com/savez/fidelity-card/discussions)
+- Ti piace il progetto → [Sponsor](https://github.com/sponsors/savez) o [offrimi una birra](https://buymeacoffee.com/goeokwihgz)
 
 ## License
 
