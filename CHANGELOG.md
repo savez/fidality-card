@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.11.3](https://github.com/savez/fidality-card/compare/v2.11.2...v2.11.3) (2026-12-07)
+
+
+### 📝 Documentation
+
+* **readme:** aggiunge i pulsanti Sponsor e Offrimi una birra ([#104](https://github.com/savez/fidality-card/issues/104)) ([94dc132](https://github.com/savez/fidality-card/commit/94dc132ee05b37e5c8d0948b2772edc6db299cfa))
+
 ## [2.11.2](https://github.com/savez/fidality-card/compare/v2.11.1...v2.11.2) (2026-10-23)
 
 
